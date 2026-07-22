@@ -1,0 +1,50 @@
+:root {
+  /* --- Paleta (a partir do gradiente já definido no projeto) --- */
+  --blue-mid: #0284D8;
+  --blue-deep: #005EA8;
+  --blue-bright: #4FC3FF;
+  --blue-ice: #B9E6FF;
+
+  /* fundo escuro, para as seções em cima do gradiente de fundo */
+  --ink: #05070c;
+  --navy: #071a30;
+  --line: rgba(255, 255, 255, 0.08);
+
+  --white: #f4f8fc;
+  --steel: #9db2c8;
+
+  --radius: 14px;
+  --font-display: "Bebas Neue", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+body {
+  min-height: 100vh;
+  width: 100vw;
+  color: var(--white);
+  background: linear-gradient(90deg, var(--blue-mid) 45%, var(--blue-deep) 100%, var(--blue-mid) 100%);
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

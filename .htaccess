@@ -1,0 +1,8 @@
+# Redireciona temporariamente a raiz do domínio para /boasvindas/
+# enquanto o site completo (impactodapresenca.com.br) não fica pronto.
+#
+# IMPORTANTE: quando o site principal estiver pronto, apague este arquivo
+# (ou remova o bloco RewriteRule) e coloque a home de verdade em public_html/.
+
+RewriteEngine On
+RewriteRule ^$ /boasvindas/ [R=302,L]

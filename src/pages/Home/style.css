@@ -1,0 +1,11 @@
+.home__footer {
+  margin-top: auto;
+  padding: 14px 24px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--bv-blue-100);
+  background: linear-gradient(90deg, #0b63c9, #38a3ff 50%, #0b63c9);
+  background-size: 200% 100%;
+}
